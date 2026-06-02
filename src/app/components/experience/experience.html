@@ -1,0 +1,18 @@
+<section class="section">
+  <h2>Professional Experience</h2>
+
+  <div class="card" *ngFor="let exp of experiences">
+    <div class="title-row">
+      <h3>{{ exp.company }}</h3>
+      <span>{{ exp.duration }}</span>
+    </div>
+
+    <h4>{{ exp.role }}</h4>
+
+    <ul>
+      <li *ngFor="let point of exp.points">
+        {{ point }}
+      </li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+.section {
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #5b2c83;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #efe3f7;
+  color: #5b2c83;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+}
